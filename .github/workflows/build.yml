@@ -1,3 +1,4 @@
+
 name: WENK Mod bauen
 on: [push, workflow_dispatch]
 jobs:
@@ -12,7 +13,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.2.0
-      - run: unzip -o wenk-mod-6.0.zip -d mod
+      - run: unzip -o wenk-mod-14.zip -d mod
       - run: gradle build
         working-directory: mod
       - uses: actions/upload-artifact@v4
